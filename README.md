@@ -1,6 +1,6 @@
 # magnon-cavity-transmon
 
-QuTiP-based simulation of a hybrid quantum system consisting of a magnon mode and a transmon qubit coupled via a microwave cavity. This was exploratory code developed during a postdoctoral project at TU Wien.
+QuTiP-based simulation of a hybrid quantum system consisting of a magnon mode and a transmon qubit coupled via a microwave cavity. This was exploratory code developed during a postdoctoral project at TU Wien funded by the Austrian Science Fund (FWF) under Project PAT-1177623.
 
 ## System Description
 The microwave cavity acts as a mediator of the interaction between the magnon and the transmon qubit. The simulation explores a regime where the rotating wave approximation (RWA) cannot be applied, and the system is governed by an effective Hamiltonian that includes both excitation-preserving and counter-rotating interaction terms.
